@@ -1,22 +1,23 @@
 # 👋 Hi there, I'm Shrikar Nakhye (@ItsShriks)
 
-🎓 Robotics Engineer | MSc Autonomous Systems @ Hochschule Bonn-Rhein-Sieg  
-🤖 Mobile manipulation, 3D perception, and robots that work alongside people  
-🌍 From Dombivli, India | Based in Bonn, Germany
+🤖 **Autonomous Systems Engineer** | Sim2Real · Robot Navigation · Robot Perception · Whole-Body Control  
+🎓 MSc Autonomous Systems @ Hochschule Bonn-Rhein-Sieg (finishing Feb 2027) · Humanoid Robots Lab, Uni Bonn  
+🌍 From Dombivli, India | Based in Bonn, Germany · 💼 Open to full-time roles from January 2027
 
 ---
 
 ### 🔭 Currently
-- 📝 **Master's thesis:** *Coupling Visibility-Aware MPC with Hierarchical Whole-Body Control for Manipulation on the Move* — on a Neobotix MPO-700 base + UR5e arm + Robotiq 2F-85 gripper
-- 🧩 Building the full ROS 2 stack for **Steve**, our robot butler: hardware bringup, drivers, simulation, and Nav2 navigation
-- 🌲 Turning unlabelled UAV LiDAR into labelled forests with **JungleLook**
+- 📝 **Master's thesis:** *Coupling Visibility-Aware MPC with Hierarchical Whole-Body Control for Manipulation on the Move*: the robot grasps while it keeps driving (MPC planner + TSID controller) on a Neobotix MPO-700 base + UR5e arm + Robotiq 2F-85 gripper
+- 🤖 Main developer of the ROS 2 stack for **Steve**, a mobile manipulator: hands-off bringup at power-on, Nav2 + SLAM navigation, and one codebase that runs in Gazebo, MuJoCo and on the real robot (**Sim2Real**)
+- 🦾 **Whole-body control** on Steve: 9-DOF task hierarchy with 0.01 cm RMS end-effector error while the base moves, plus visibility-aware active perception
 
 ---
 
 ### 🔧 What I Do
-- 🦾 Mobile manipulation: whole-body control, MPC, inverse kinematics, grasping
-- 📡 3D perception: LiDAR point cloud segmentation, RGB-D vision, PointNet / PointNet++
-- 🛠️ Robot software: ROS 2 bringup, drivers, MuJoCo & Gazebo simulation, Nav2
+- 🔁 **Sim2Real:** the same ROS 2 code in Gazebo, MuJoCo and on hardware; sensor calibration and bringup on real robots
+- 🧭 **Robot navigation:** Nav2, SLAM Toolbox / AMCL, RTAB-Map, EKF fusion of LiDAR, IMU and encoders
+- 👁️ **Robot perception:** LiDAR point cloud segmentation, RGB-D vision, eye-in-hand calibration, PointNet / PointNet++, YOLO
+- 🦾 **Whole-body control (WBC) & planning:** hierarchical QP control, TSID, MPC, inverse kinematics, grasping
 - 💡 Aspiring to create robots that help farmers and support the elderly
 
 ---
@@ -25,8 +26,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🤖 [**Steve: Mobile Manipulator**](https://github.com/ItsShriks/steve_ros2_ws) | ROS 2 stack for an MPO-700 + UR5e mobile manipulator, Sim2Real across Gazebo, MuJoCo and hardware, with whole-body control: [workspace](https://github.com/ItsShriks/steve_ros2_ws), [essentials](https://github.com/ItsShriks/steve_essentials), [hardware bringup](https://github.com/ItsShriks/steve_hardware_bringup), [simulation](https://github.com/ItsShriks/steve_simulation), [navigation](https://github.com/ItsShriks/steve_navigation) | ROS 2, Nav2, WBC, C++, Python |
 | 🌲 [**JungleLook**](https://github.com/ItsShriks/JungleLook) | Label-free segmentation of forest point clouds: geometric pseudo-labels → PointNet/PointNet++ (from scratch in PyTorch) → stump inventory. 0.80 mIoU on real UAV LiDAR, 98.8 % annotation-registration inliers | Python, PyTorch, Open3D |
-| 🤖 [**Steve — Robot Butler**](https://github.com/ItsShriks/steve_essentials) | ROS 2 stack for an MPO-700 + UR5e mobile manipulator: [essentials](https://github.com/ItsShriks/steve_essentials), [hardware bringup](https://github.com/ItsShriks/steve_hardware_bringup), [simulation](https://github.com/ItsShriks/steve_simulation), [navigation](https://github.com/ItsShriks/steve_navigation) | ROS 2, Nav2, C++, Python |
 | 🦾 [**MMO-700 MuJoCo Sim**](https://github.com/ItsShriks/porta_ros2_ws) | Thesis simulation: autonomous drive → reach IK → grasp → lift with an omnidirectional mobile manipulator | MuJoCo, Python |
 | 🧍 [**RoboCompanion**](https://github.com/ItsShriks/RoboCompanion) | Human service robot with YOLOv8-based person following on RGB-D sensors | ROS, YOLOv8, Docker |
 | 🌍 [**PrithviVision**](https://github.com/ItsShriks/PrithviVision) | Shadow-casting object segmentation in aerial imagery of Bonn with U-Net, YOLO and Mask R-CNN | PyTorch, YOLO |
@@ -49,7 +50,8 @@
 ### 🛠 Tech Stack
 ```yaml
 Languages:   Python, C++, Bash, LaTeX
-Robotics:    ROS 2, ROS, Nav2, MoveIt, MuJoCo, Gazebo
+Robotics:    ROS 2, ROS, Nav2, SLAM Toolbox, RTAB-Map, MoveIt 2, MuJoCo, Gazebo
+Control:     Whole-body control, TSID, MPC, QP, EKF
 ML/Vision:   PyTorch, OpenCV, Open3D, PointNet/PointNet++, YOLO
 Hardware:    Neobotix MPO-700, UR5e, Robotiq 2F-85, Intel RealSense, SICK LiDAR, Jetson Nano, Raspberry Pi
 Tools:       Docker, Git, Conda/Pixi, Jupyter, CloudCompare, QGIS
